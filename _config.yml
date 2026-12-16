@@ -1,0 +1,16 @@
+title: Pricing Lab - SQL case study
+description: Where a London foodservice wholesaler loses revenue and margin. A MySQL case study by Theo Faulkner.
+author: Theo Faulkner
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+
+# Image shown when the page link is shared (LinkedIn, Slack, WhatsApp)
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/og-image.png
+
+twitter:
+  card: summary_large_image
