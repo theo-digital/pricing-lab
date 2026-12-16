@@ -10,7 +10,7 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/og-image.png
+      image: /assets/og-image-v2.png
 
 twitter:
   card: summary_large_image
