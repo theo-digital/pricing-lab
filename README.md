@@ -1,4 +1,4 @@
-# Pricing Lab: SQL analysis of a foodservice wholesaler
+# Pricing Lab — SQL analysis of a foodservice wholesaler
 
 I am learning SQL from zero (I started on 18 November 2026). This project is where I practise on a realistic business problem and show my working.
 
@@ -10,7 +10,7 @@ The data is **fictional**: 12 months (Nov 2025 – Oct 2026) of orders for a Lon
 
 ## My Findings/Observations
 
-| # | Finding | Figure |
+| No. | Finding | Figure |
 |---|---|---|
 | 1 | Revenue lost because we could not supply the products | **£530,573 (7.9% of revenue)** |
 | 2 | One supplier, Summit Imports, causes most of those losses | **42% of lost revenue, but only 17% of sales attribution**. Also a lead time of 14 days, double the next slowest |
@@ -33,7 +33,7 @@ The data is **fictional**: 12 months (Nov 2025 – Oct 2026) of orders for a Lon
 - **Start with a question.** Each query starts with the business question, written as a comment.
 - **A gut check before the query.** I guess the answer as a number, then compare. I was often wrong (I guessed promotions would raise margin; they cut it by 43%), and that is the point; it's useful to know that crunching the numbers is always necessary.
 - **Checking my results.** Right number of rows, totals that match a known figure, and one value worked out by hand. A result can look right and still be wrong.
-- **Notes on every query.** `my_queries.sql` has each final query with my comments: what I expected, what I found, what went wrong and how I fixed it.
+- **Notes on every query.** [`my_queries.sql`](https://github.com/theo-digital/pricing-lab/blob/main/my_queries.sql) has each final query with my comments: what I expected, what I found, what went wrong and how I fixed it.
 
 ## SQL skills used
 
@@ -58,5 +58,7 @@ The data is **fictional**: 12 months (Nov 2025 – Oct 2026) of orders for a Lon
 
 ## Files
 
-- `my_queries.sql` — every final query, with my notes
+- Live page: https://theo-digital.github.io/pricing-lab/
+
+- [`my_queries.sql`](https://github.com/theo-digital/pricing-lab/blob/main/my_queries.sql) — every final query, with my notes
 - `README.md` — this page
