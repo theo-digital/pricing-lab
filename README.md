@@ -1,4 +1,4 @@
-# Pricing Lab — SQL analysis of a foodservice wholesaler
+# Pricing Lab: SQL analysis of a foodservice wholesaler
 
 I am learning SQL from zero (I started on 18 November 2026). This project is where I practise on a realistic business problem and show my working.
 
