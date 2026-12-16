@@ -4,7 +4,7 @@
 
 A case study in MySQL: where a London foodservice wholesaler loses revenue and margin, and what I would do about it.
 
-The data is **simulated**: 12 months (Nov 2025 - Oct 2026) of orders, with 80 customers, 72 products, 12 suppliers, about 6,000 orders and 34,000 order lines, plus supplier cost changes, price changes, promotions and missed sales. I wrote every query myself, with Claude as a tutor: mostly hints, and the full answer only when I was stuck.
+The data is **simulated**: 12 months (Nov 2025 - Oct 2026) of orders, with 80 customers, 72 products, 12 suppliers, about 6,000 orders and 34,000 order lines, plus supplier cost changes, price changes, promotions and missed sales. I wrote every query myself, with Claude as a tutor.
 
 **Total revenue:** £6.75m · **Gross margin:** 16.0%
 
