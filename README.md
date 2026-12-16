@@ -32,7 +32,7 @@ The data is **simulated**: 12 months (Nov 2025 - Oct 2026) of orders, with 80 cu
 | **Chilled & Dairy** had 22 cost increases but only 12 price changes; margin fell from 15.0% to 5.7% | Negotiate longer-term deals with these suppliers to steady costs. Back-up: raise prices in line with costs | About **£106k** of margin if the category gets back to its April margin |
 | **Quality rejects** cost £141k of lost revenue, and 44% of it traces to Summit Imports | Add a contract clause that passes these losses back to the supplier, starting with Summit | Up to **£62k** from Summit alone, plus pressure on suppliers to improve quality |
 
-**How I estimated these (rough figures, not forecasts):**
+**How I estimated these (rough figures):**
 1. Summit loses 19.9% of its revenue to missed sales; the other 11 suppliers lose 5.5% on average. If half of Summit's £1.13m moved to suppliers at 5.5%: £563k × (19.9% − 5.5%) ≈ £81k.
 2. Chilled & Dairy revenue is about £1.14m a year. Getting back from 5.7% to 15.0% margin: £1.14m × 9.3 points ≈ £106k.
 3. Summit's quality rejects cost £62k. That is the most a clause could recover from Summit.
