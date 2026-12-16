@@ -2,7 +2,7 @@
 
 I am learning SQL from zero (I started on 18 November 2026). This project is where I practise on a realistic business problem and show my working.
 
-The data is **fictional**: 12 months (Nov 2025 – Oct 2026) of orders for a London foodservice wholesaler. It has 80 customers, 72 products, 12 suppliers, about 6,000 orders and 34,000 order lines, plus supplier cost changes, price changes, promotions and missed sales. I wrote every query myself, in MySQL, with Claude as a tutor: mostly hints, and the full answer only when I was stuck.
+The data is **fictional**: 12 months (Nov 2025 - Oct 2026) of orders for a London foodservice wholesaler. It has 80 customers, 72 products, 12 suppliers, about 6,000 orders and 34,000 order lines, plus supplier cost changes, price changes, promotions and missed sales. I wrote every query myself, in MySQL, with Claude as a tutor: mostly hints, and the full answer only when I was stuck.
 
 **Total revenue:** £6.75m · **Gross margin:** 16.0%
 
@@ -15,7 +15,7 @@ The data is **fictional**: 12 months (Nov 2025 – Oct 2026) of orders for a Lon
 | 1 | Revenue lost because we could not supply the products | **£530,573 (7.9% of revenue)** |
 | 2 | One supplier, Summit Imports, causes most of those losses | **42% of lost revenue, but only 17% of sales attribution**. Also a lead time of 14 days, double the next slowest |
 | 3 | Supply gets worse in the busiest season | December loses **11.3%** of its revenue, against 7.9% for the year |
-| 4 | Chilled & Dairy product margins are getting squeezed: supplier costs rose, prices did not follow | Margin fell from **15.0% (April) to 5.7% (Sep–Oct)**. 22 cost increases, only 12 price changes |
+| 4 | Chilled & Dairy product margins are getting squeezed: supplier costs rose, prices did not follow | Margin fell from **15.0% (April) to 5.7% (Sep-Oct)**. 22 cost increases, only 12 price changes |
 | 5 | Prices are slow to catch up with costs (slow cost pass-through) | **58 days** on average from a cost increase to the next price change. Only 47 of 77 cost increases were ever passed on |
 | 6 | Promotions sell more but earn less | Sea Salt on promotion: volume **+44%**, revenue **+17%**, margin per line **−43%** |
 | 7 | Some customers are over-discounted | Velvet Dining Room: **22%** discount against a 12.4% average for hotels, and only **1.5%** margin |
@@ -50,7 +50,7 @@ The data is **fictional**: 12 months (Nov 2025 – Oct 2026) of orders for a Lon
 
 ## Progress
 
-**25 of 49 learning items done (51%)** · about 30 hours over 28 sessions (Nov–Dec 2026)
+**25 of 49 learning items done (51%)** · about 30 hours over 28 sessions (Nov-Dec 2026)
 
 - ✅ Basics, grouping, joins, subqueries, supplier and missed-sales analysis, pricing analysis
 - ⏳ Next: Power BI dashboard of these findings, outer joins, window functions, data-cleaning drills
@@ -60,5 +60,5 @@ The data is **fictional**: 12 months (Nov 2025 – Oct 2026) of orders for a Lon
 
 - Live page: https://theo-digital.github.io/pricing-lab/
 
-- [`my_queries.sql`](https://github.com/theo-digital/pricing-lab/blob/main/my_queries.sql) — every final query, with my notes
-- `README.md` — this page
+- [`my_queries.sql`](https://github.com/theo-digital/pricing-lab/blob/main/my_queries.sql) - every final query, with my notes
+- `README.md` - this page
