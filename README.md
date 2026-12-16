@@ -14,12 +14,12 @@ The data is **simulated**: 12 months (Nov 2025 - Oct 2026) of orders, with 80 cu
 
 | No. | Finding | Figure |
 |---|---|---|
-| 1 | Revenue lost because we could not supply the products | **£530,573 (7.9% of revenue)** |
+| 1 | Revenue lost because the wholesaler could not supply the products | **£530,573 (7.9% of revenue)** |
 | 2 | One supplier, Summit Imports, causes most of those losses | **42% of lost revenue, but only 17% of revenue**. Its lead time is 14 days, double the next slowest |
 | 3 | Supply gets worse in the busiest season | December loses **11.3%** of its revenue, against 7.9% for the year |
 | 4 | Chilled & Dairy margins are getting squeezed: supplier costs rose, prices did not follow | Margin fell from **15.0% (April) to 5.7% (Sep-Oct)**. 22 cost increases, only 12 price changes |
 | 5 | Prices are slow to catch up with costs (slow cost pass-through) | **58 days** on average from a cost increase to the next price change. Only 47 of 77 cost increases were ever passed on |
-| 6 | Promotions sell more but earn less | Sea Salt on promotion: volume **+44%**, revenue **+17%**, margin per line **−43%** |
+| 6 | A promotion sold more but earned less | Sea Salt on promotion: volume **+44%**, revenue **+17%**, margin per line **−43%** |
 | 7 | Some customers are over-discounted | Velvet Dining Room: **22%** discount against a 12.4% average for hotels, and only **1.5%** margin |
 
 ![Chilled & Dairy gross margin by month: about 15% until April, then down to 5.7% by September-October after two waves of supplier cost rises](assets/chilled-dairy-margin.png)
@@ -118,7 +118,7 @@ I started learning SQL on 18 November 2026. **25 of 49 learning items done (51%)
 
 ## About me
 
-I'm Theo Faulkner, an analyst based in West London. I spent nearly two years as a Research Associate at PEI Group (private-markets data), and I have built and priced my own products as a founder. I'm looking for a Pricing Analyst role (or similar) where I can use SQL on real pricing problems.
+I enjoy finding arbitrage and opportunity in the numbers and turning data into decisions. I'm Theo Faulkner, an analyst based in West London. I spent nearly two years as a Research Associate at PEI Group (private-markets data), and I have built and priced my own products as a founder. I'm looking for a Pricing Analyst role (or similar) where I can use SQL on real pricing problems.
 
 [LinkedIn](https://www.linkedin.com/in/theo-faulkner-7ab54a1a3/) · [GitHub](https://github.com/theo-digital) · theo.111@hotmail.co.uk
 
