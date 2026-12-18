@@ -1,6 +1,6 @@
 # Pricing Lab - SQL analysis of a foodservice wholesaler
 
-**Theo Faulkner** · Greenford, London · [LinkedIn](https://www.linkedin.com/in/theo-faulkner-7ab54a1a3/) · [GitHub](https://github.com/theo-digital) · theo.111@hotmail.co.uk
+**Theo Faulkner** · Greenford, London · [LinkedIn](https://www.linkedin.com/in/theo-faulkner-7ab54a1a3/) · [GitHub](https://github.com/theo-digital) · theo.111@hotmail.co.uk · [CV (PDF)](assets/Theo_Faulkner_CV.pdf)
 
 I enjoy finding arbitrage and opportunity in the numbers and turning data into decisions. I spent nearly two years as a Research Associate at PEI Group (private-markets data), and I have built and priced my own products as a founder. I'm looking for a Pricing Analyst role (or similar) where I can use SQL on real pricing problems.
 
