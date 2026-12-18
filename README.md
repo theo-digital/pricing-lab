@@ -2,15 +2,17 @@
 
 **Theo Faulkner** · Greenford, London · [LinkedIn](https://www.linkedin.com/in/theo-faulkner-7ab54a1a3/) · [GitHub](https://github.com/theo-digital) · theo.111@hotmail.co.uk
 
-A case study in MySQL: where a London foodservice wholesaler loses revenue and margin, and what I would do about it.
+I enjoy finding arbitrage and opportunity in the numbers and turning data into decisions. I spent nearly two years as a Research Associate at PEI Group (private-markets data), and I have built and priced my own products as a founder. I'm looking for a Pricing Analyst role (or similar) where I can use SQL on real pricing problems.
 
-The data is **simulated**: 12 months (Nov 2025 - Oct 2026) of orders, with 80 customers, 72 products, 12 suppliers, about 6,000 orders and 34,000 order lines, plus supplier cost changes, price changes, promotions and missed sales. I wrote every query myself, with Claude as a tutor.
+**For Context:** A wholesaler buys food from suppliers (such as Summit Imports) and sells it to hotels, restaurants and other caterers (such as Velvet Dining Room, a hotel). I used SQL, a language for asking questions of a database, on one year of its sales data. My aim was to find where it loses money and what it should change. The business is simulated, but these problems are common in real wholesale and retail.
+
+The data covers 12 months (Nov 2025 - Oct 2026): 80 customers, 72 products, 12 suppliers, about 6,000 orders and 34,000 order lines, plus supplier cost changes, price changes, promotions and missed sales. I'm self-taught in SQL since November 2026, using Claude to explain new concepts and to check my work. I wrote every query myself; they are all in [`my_queries.sql`](https://github.com/theo-digital/pricing-lab/blob/main/my_queries.sql), with my notes.
 
 **Total revenue:** £6.75m · **Gross margin:** 16.0%
 
 ---
 
-## My Findings/Observations
+## What I found
 
 | No. | Finding | Figure |
 |---|---|---|
@@ -22,9 +24,11 @@ The data is **simulated**: 12 months (Nov 2025 - Oct 2026) of orders, with 80 cu
 | 6 | A promotion sold more but earned less | Sea Salt on promotion: volume **+44%**, revenue **+17%**, margin per line **−43%** |
 | 7 | Some customers are over-discounted | Velvet Dining Room: **22%** discount against a 12.4% average for hotels, and only **1.5%** margin |
 
+![Each supplier's share of lost revenue against its share of revenue: Summit Imports causes 42.2% of lost revenue but makes only 16.7% of revenue, with a 14-day lead time](assets/supplier-lost-revenue.png)
+
 ![Chilled & Dairy gross margin by month: about 15% until April, then down to 5.7% by September-October after two waves of supplier cost rises](assets/chilled-dairy-margin.png)
 
-## What I would recommend (to the Head of Procurement/Buying)
+## My recommendations (to the Head of Procurement/Buying)
 
 | Problem | What to do | Estimated effect (per year) |
 |---|---|---|
@@ -38,6 +42,17 @@ The data is **simulated**: 12 months (Nov 2025 - Oct 2026) of orders, with 80 cu
 3. Summit's quality rejects cost £62k. That is the most a clause could recover from Summit.
 
 ---
+
+## My Methodology
+
+- **Start with a question.** Each query starts with the business question, written as a comment.
+- **A gut check before the query.** I write down the answer I expect as a number, then compare it with the result. The promotion result is a good example: I expected promotions to raise margin, but they cut margin per line by 43%. Gaps like this are why I test every assumption against the data.
+- **Checking my results.** Right number of rows, totals that match a known figure, one value worked out by hand, and a check that no JOIN duplicates rows and inflates the totals. A result can look right and still be wrong.
+- **Notes on every query.** [`my_queries.sql`](https://github.com/theo-digital/pricing-lab/blob/main/my_queries.sql) has each final query with my comments: what I expected, what I found and how I checked it.
+
+## SQL skills used
+
+`SELECT` · `WHERE` (with `AND` / `OR`) · `GROUP BY` / `HAVING` · `ORDER BY` · `SUM` / `AVG` / `COUNT` / `MIN` · multi-table `JOIN`s · `LEFT JOIN` · subqueries (linked, unlinked, and in `FROM`) · `DATE_FORMAT` · `DATEDIFF` · `IS NULL`
 
 ## Key queries
 
@@ -57,7 +72,7 @@ ORDER BY est_lost_revenue DESC;
 -- Summit Imports 223,809.53 (14 days); Coastline Seafood 117,118.78 (2); ... 12 rows, adds to 530,573.14
 ```
 
-**Did Chilled & Dairy's margin fall during the year?** (finding 4, the chart above)
+**Did Chilled & Dairy's margin fall during the year?** (finding 4, the second chart above)
 
 ```sql
 SELECT ROUND(SUM(ol.qty * 100 * (ol.net_unit_price - ol.unit_cost)) / SUM(ol.qty * ol.net_unit_price), 2) AS margin_pct,
@@ -85,46 +100,3 @@ FROM (SELECT MIN(DATEDIFF(pc.effective_date, cc.effective_date)) AS days_passed,
      ) AS first_response;
 -- 58.1 days. The inner query keeps only the FIRST price change after each cost increase (47 rows).
 ```
-
----
-
-## My Methodology
-
-- **Start with a question.** Each query starts with the business question, written as a comment.
-- **A gut check before the query.** I guess the answer as a number, then compare. I was often wrong (I guessed promotions would raise margin; they cut it by 43%), and that is the point; it's useful to know that crunching the numbers is always necessary.
-- **Checking my results.** Right number of rows, totals that match a known figure, and one value worked out by hand. A result can look right and still be wrong.
-- **Notes on every query.** [`my_queries.sql`](https://github.com/theo-digital/pricing-lab/blob/main/my_queries.sql) has each final query with my comments: what I expected, what I found, what went wrong and how I fixed it.
-
-## Mistakes I made and fixed
-
-- **A JOIN can multiply your totals.** Joining two tables that both repeat a product gave every sale several times. Now I check: does each row match exactly one row?
-- **The right shape can hide wrong numbers.** One query had the right 12 rows and the right order, but showed revenue in a "%" column. Now I always check one value by hand, even if it takes a minute or two longer.
-- **Filter rows with `WHERE`, groups with `HAVING`.** And `WHERE` goes after all the JOINs.
-- **Go back to the last working query.** When I retyped a query from memory, I lost parts of it. Changing one thing at a time works better.
-
-## SQL skills used
-
-`SELECT` · `WHERE` (with `AND` / `OR`) · `GROUP BY` / `HAVING` · `ORDER BY` · `SUM` / `AVG` / `COUNT` / `MIN` · multi-table `JOIN`s · subqueries (linked, unlinked, and in `FROM`) · `DATE_FORMAT` · `DATEDIFF` · `IS NULL`
-
----
-
-## Progress
-
-I started learning SQL on 18 November 2026. **25 of 49 learning items done (51%)** · about 30 hours over 28 sessions (Nov-Dec 2026)
-
-- ✅ Basics, grouping, joins, subqueries, supplier and missed-sales analysis, pricing analysis
-- ⏳ Next: Power BI dashboard of these findings, outer joins, window functions, data-cleaning drills
-- Then: my own end-to-end project on real data
-
-## About me
-
-I enjoy finding arbitrage and opportunity in the numbers and turning data into decisions. I'm Theo Faulkner, an analyst based in West London. I spent nearly two years as a Research Associate at PEI Group (private-markets data), and I have built and priced my own products as a founder. I'm looking for a Pricing Analyst role (or similar) where I can use SQL on real pricing problems.
-
-[LinkedIn](https://www.linkedin.com/in/theo-faulkner-7ab54a1a3/) · [GitHub](https://github.com/theo-digital) · theo.111@hotmail.co.uk
-
-## Files
-
-- Live page: https://theo-digital.github.io/pricing-lab/
-- [`my_queries.sql`](https://github.com/theo-digital/pricing-lab/blob/main/my_queries.sql) - every final query, with my notes
-- `README.md` - this page
-- `assets/` - the chart and the link-preview image
